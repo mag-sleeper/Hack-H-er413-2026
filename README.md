@@ -39,30 +39,14 @@ This project demo addresses **Centralized Availability & Task Reassignment Hub**
 
 ## 🚀 How Judges Can Run It
 
-### Option 1: Open online (recommended)
-
-After deploying to **Streamlit Community Cloud**, judges can use the app in the browser with no installation.
-
-1. **Push** this repo to GitHub (if you haven’t already).
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Select this repository. Set **Main file** to `app.py` and **Branch** to `main` or `master`.
-4. Click **Deploy** and wait for the build. You’ll get a link like `https://xxx.streamlit.app`.
-5. Put that link in the «Try it online» section below and **paste it in your submission** so judges can open it directly.
-
-**Suggested text for your submission:**  
-> Live demo: [Your Streamlit link]  
-> Judges can open it in the browser; no local setup required.
-
-### Option 2: Run locally
-
-If judges prefer to run it locally, run these commands **from the project root** (the folder that contains `app.py` and `requirements.txt`).
+Run these commands **from the project root** (the folder that contains `app.py` and `requirements.txt`).
 
 If the folder already exists (e.g. you’re already in the project), skip the clone and `cd` steps.
 
 ```bash
 # Clone the repo (skip if you already have the project)
-git clone https://github.com/mag-sleeper/Hack-H-er413_2026.git
-cd Hack-H-er413_2026
+git clone https://github.com/mag-sleeper/Hack-H-er413-2026.git
+cd Hack-H-er413-2026
 
 # Use python3 on macOS/Linux if `python` is not available
 python3 -m venv venv
@@ -78,8 +62,8 @@ streamlit run app.py
 **On Windows** (run from the project root in **Command Prompt** or **PowerShell**):
 
 ```cmd
-git clone https://github.com/mag-sleeper/Hack-H-er413_2026.git
-cd Hack-H-er413_2026
+git clone https://github.com/mag-sleeper/Hack-H-er413-2026.git
+cd Hack-H-er413-2026
 
 python -m venv venv
 venv\Scripts\activate
