@@ -6,7 +6,7 @@ A single dashboard to see all projects and every staff’s status and assignment
 
 ---
 
-## 🎯 Hackathon Theme
+## About Project
 
 This project demo addresses **Centralized Availability & Task Reassignment Hub**:
 
@@ -16,14 +16,14 @@ This project demo addresses **Centralized Availability & Task Reassignment Hub**
 
 ---
 
-## 💡 Inspiration
+## Inspiration
 
 - **Oxygen Not Included**: Time-slot schedules.
 - **Arknights**: Operators have skills (six dimensions), get assigned to facilities (task groups), and you see at a glance who is in which project/task.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |--------|-------------|
@@ -37,7 +37,7 @@ This project demo addresses **Centralized Availability & Task Reassignment Hub**
 
 ---
 
-## 🚀 How Judges Can Run It
+## How To Run It
 
 Run these commands **from the project root** (the folder that contains `app.py` and `requirements.txt`).
 
@@ -79,12 +79,6 @@ The app will open at `http://localhost:8501`; if it doesn’t, open that URL in 
 **Troubleshooting:** If `python` or `pip` is not found, use `python3` and `pip3` (or `python3 -m pip install -r requirements.txt`). On Windows you can also try `py -m venv venv` and `py -m pip install -r requirements.txt`. Ensure you are in the project directory so `requirements.txt` exists.
 
 ---
-
-## Try it online
-
-> After deploying, add your Streamlit link here, e.g.:  
-> **https://your-app-name.streamlit.app**
-
 ---
 
 ## 📁 Tech stack & structure
